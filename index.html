@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineBook - Browse Movies</title>
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/global.css">
+    <link rel="stylesheet" href="assets/css/navbar.css">
+    <link rel="stylesheet" href="assets/css/movies.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">🎬 CineBook</div>
+        <div class="nav-links">
+            <a href="index.html" class="active">Home</a>
+            <a href="my-bookings.html">My Bookings</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="search-section">
+            <input type="text" class="search-bar" id="searchInput" placeholder="Search for movies...">
+            <select class="genre-filter" id="genreFilter">
+                <option value="">All Genres</option>
+                <option value="action">Action</option>
+                <option value="comedy">Comedy</option>
+                <option value="drama">Drama</option>
+                <option value="horror">Horror</option>
+                <option value="sci-fi">Sci-Fi</option>
+                <option value="thriller">Thriller</option>
+                <option value="romance">Romance</option>
+                <option value="documentary">Documentary</option>
+            </select>
+        </div>
+
+        <div id="loader" class="loader" style="display: none;">Loading movies...</div>
+        <div id="error" class="error" style="display: none;"></div>
+        <div id="moviesGrid" class="movies-grid"></div>
+
+        <div class="pagination" id="paginationContainer">
+            <button class="page-btn" id="prevPage">Previous</button>
+            <span id="pageInfo" class="page-info"></span>
+            <button class="page-btn" id="nextPage">Next</button>
+        </div>
+    </div>
+
+    <script type="module" src="assets/js/app.js"></script>
+    <script type="module" src="assets/js/pages/browse.js"></script>
+</body>
+</html>

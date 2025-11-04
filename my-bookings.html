@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineBook - My Bookings</title>
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/global.css">
+    <link rel="stylesheet" href="assets/css/navbar.css">
+    <link rel="stylesheet" href="assets/css/booking.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">🎬 CineBook</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="my-bookings.html" class="active">My Bookings</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h2 style="margin-bottom: 2rem;">My Bookings</h2>
+        
+        <div class="email-input-section">
+            <input type="email" id="userEmailInput" class="search-bar" placeholder="Enter your email to view bookings...">
+            <button class="btn" id="loadBookingsBtn">Load Bookings</button>
+        </div>
+
+        <div id="loader" class="loader" style="display: none;">Loading bookings...</div>
+        <div id="error" class="error" style="display: none;"></div>
+        <div id="bookingsList"></div>
+    </div>
+
+    <script type="module" src="assets/js/app.js"></script>
+    <script type="module" src="assets/js/pages/myBookings.js"></script>
+</body>
+</html>
